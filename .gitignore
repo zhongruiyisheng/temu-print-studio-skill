@@ -13,6 +13,10 @@
 *.psd
 *.ai
 
+# 例外：用户明确要求提交的本仓库印花图
+!assets/prints/
+!assets/prints/*.jpg
+
 # 清点产出（含本地完整路径）
 糖果袋印花清单.csv
 糖果袋印花目录.md

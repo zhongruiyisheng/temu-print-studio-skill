@@ -3,7 +3,7 @@
 > 一个为 Temu 原创印花小商品服务的、可复用的创作技能（skill）与工作台资料库。
 > A reusable skill + working kit for creating original print patterns for small Temu products.
 
-**English summary:** This repo is a work-in-progress kit for moos's Temu print-pattern workflow: 6 starter pattern briefs, per-product size/placement notes, a mockup-set and short-video workflow, and a read-only PowerShell inventory script for existing candy-bag prints. It contains no finished product photos, no pattern image files, and no claims about sales, users, or platform approval.
+**English summary:** This repo is a work-in-progress kit for moos's Temu print-pattern workflow: 6 starter pattern briefs, per-product size/placement notes, a mockup-set and short-video workflow, a read-only PowerShell inventory script for existing candy-bag prints, and 8 user-provided print images (3 Christmas robin, 5 medical/health) in `assets/prints/`. It contains no finished product photos, no claims about sales, users, or platform approval.
 
 ---
 
@@ -14,7 +14,8 @@
 - **6 个图稿目前只是文字 brief（草稿），还没有生成/定稿的印花图片。** 见 `examples/pattern-briefs.md`。不要把它们当作已完成、可直接上架的图案。
 - **重复检查尚未完成。** 糖果收纳袋的已有印花存放在用户本地 Windows 的 D 盘，云端无法直接读取；清点脚本（`scripts/inventory-candy-bags.ps1`）尚未在那台电脑上运行过，`糖果袋印花目录.md` / `糖果袋印花清单.csv` 尚未产出。**在清点结果出来之前，6 个 brief 都没有对照已有印花做过查重**，樱桃、雏菊这类常见主题尤其需要先查重再定稿、上架。
 - **供应商模板尚未核对。** `docs/product-templates.md` 里的尺寸与版位提示是创作空间里的工作建议（workspace suggestions），**上架前必须对照供应商模板重新核对**，不能直接当作生产尺寸使用。
-- **没有截图、没有演示 GIF、没有实拍图。** 本仓库目前不含任何图片文件；README 里也没有假装存在的截图或演示链接。等真实图案、样机图产出后，再补真实素材。
+- **印花图已补 8 张（2026-12-06）。** 见 `assets/prints/`：3 张圣诞知更鸟、5 张医疗 / 健康主题，均为 1340 × 1880 px JPEG。它们是用户提供的已有图案图片，**尚未查重、尚未定稿**，不要直接当作可上架图案。
+- **没有截图、没有演示 GIF、没有实拍图。** 本仓库目前不含样机图与演示 GIF；等样机图产出后，再补真实素材。
 - **没有使用量、销量、星标、用户数方面的任何宣称。** 本项目不声称用过 Grok、没有 Grok 使用记录、不声称是开源维护项目；它是为 Grok for Builders 申请准备的**代表作资料整理**，申请时应如实说明当前状态。
 
 如果你是从 Grok for Builders 申请页点进来的：这就是申请者目前真实的工作整理，欢迎按上面状态理解，不要把它当成已完成产品。
@@ -59,6 +60,11 @@ temu-print-studio-skill/
 │   └── inventory-candy-bags.ps1       # 只读清点脚本（Windows PowerShell）
 ├── docs/
 │   └── product-templates.md           # 6 款产品尺寸与版位提示（工作建议）
+├── assets/
+│   └── prints/
+│       ├── README.md                  # 8 张印花图目录：3 张圣诞知更鸟 + 5 张医疗/健康
+│       ├── christmas-robin-*.jpg      # 圣诞知更鸟（3 张）
+│       └── medical-*.jpg              # 医疗 / 健康（5 张）
 └── examples/
     └── pattern-briefs.md              # 6 个 starter 图案 brief（草稿）
 ```
@@ -109,10 +115,10 @@ temu-print-studio-skill/
 
 - [ ] 在本地 Windows 上运行清点脚本，产出 `糖果袋印花清单.csv` / `糖果袋印花目录.md`
 - [ ] 用清点结果给 6 个 brief 做查重，标记疑似重复
-- [ ] 生成第一批真实印花图片（先做圣诞主题）
+- [x] 生成第一批真实印花图片（先做圣诞主题）——2026-12-06 已补 8 张用户提供的印花图（3 张圣诞知更鸟 + 5 张医疗 / 健康），见 `assets/prints/`；仍需查重与定稿
 - [ ] 对照供应商模板核对 6 款产品的生产尺寸与版位
 - [ ] 产出真实样机图与一段演示 GIF，再补到 README
-- [ ] 决定 GitHub 仓库名并推送（本仓库目前只在本地，未推送）
+- [x] 决定 GitHub 仓库名并推送——已推送到 `zhongruiyisheng/temu-print-studio-skill`，本次更新为第二批提交
 
 ## License
 
